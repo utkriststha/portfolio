@@ -72,6 +72,9 @@
 .nav .navIcons .educationBtn:hover i {
     background-color: var(--education);
 }
+.nav .navIcons .certificationsBtn:hover i {
+    background-color: var(--certifications);
+}
 .nav .navIcons .skillsBtn:hover i {
     background-color: var(--skills);
 }

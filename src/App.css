@@ -40,6 +40,7 @@ body {
   --home: #00dca9;
   --about: #eb5e28;
   --education: #00a8e8;
+  --certifications: #9b5de5;
   --contentIdentifier: #4b5060;
   --contentHeading: rgb(38, 29, 29);
   --contentSubHeading: rgb(71, 60, 60);
@@ -80,6 +81,7 @@ body {
   --home: #00dca9;
   --about: #eb5e28;
   --education: #00a8e8;
+  --certifications: #9b5de5;
   --contentIdentifier: #dbe4ff;
   --contentHeading: rgb(206, 206, 206);
   --contentSubHeading: rgba(197, 189, 189, 0.857);
@@ -109,7 +111,7 @@ body {
 
 .container {
   padding: 0 15%;
-  min-height: 90vh;
+  min-height: 96vh;
   padding-bottom: 80px;
   display: flex;
   flex-direction: column;

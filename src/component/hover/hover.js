@@ -161,6 +161,23 @@ function Hover({ switchTheme, theme }) {
                             </span>
                         </li>
                     </Link>
+                    <Link
+                        to="certifications"
+                        spy={true}
+                        smooth={true}
+                        offset={-50}
+                        duration={500}
+                    >
+                        <li
+                            onClick={() => onClickMenu("nav")}
+                            className="icon certificationsBtn"
+                        >
+                            <span className="iconDetail">Certifications</span>
+                            <span>
+                                <i className="fa-solid fa-certificate"></i>
+                            </span>
+                        </li>
+                    </Link>
                     {/* <Link
                         to="skills"
                         spy={true}

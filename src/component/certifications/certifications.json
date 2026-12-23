@@ -1,0 +1,66 @@
+[
+    {
+        "title": "AWS Certified Cloud Practitioner",
+        "issuer": "Amazon Web Services",
+        "date": "2026-09-30",
+        "url": "https://www.credly.com/badges/43d59235-dd00-4e2a-8b05-1377b8437920/public_url",
+        "badge": "/badges/aws-certified-cloud-practitioner.png",
+        "need_bagde_background": false
+    },
+    {
+        "title": "AWS Certified AI Practitioner",
+        "issuer": "Amazon Web Services",
+        "date": "2026-09-01",
+        "url": "https://www.credly.com/badges/fe91a6f3-6671-44d5-b59d-33ac22fe55e7/public_url",
+        "badge": "/badges/aws-certified-ai-practitioner.png",
+        "need_bagde_background": false
+    },
+    {
+        "title": "AI Engineer Agentic Track: The Complete Agent & MCP Course",
+        "issuer": "Udemy",
+        "date": "2026-08-23",
+        "url": "https://www.udemy.com/certificate/UC-d3b8fbcb-84bc-4c1b-90f5-4d7513f64f40/",
+        "badge": "/badges/udemy.webp",
+        "need_bagde_background": true
+    },
+    {
+        "title": "AI Engineer Core Track: LLM Engineering, RAG, QLoRA, Agents",
+        "issuer": "Udemy",
+        "date": "2026-06-28",
+        "url": "https://www.udemy.com/certificate/UC-33a8bd87-9217-4df8-95b6-78b7814e7664/",
+        "badge": "/badges/udemy.webp",
+        "need_bagde_background": true
+    },
+    {
+        "title": "Complete A.I. & Machine Learning, Data Science Bootcamp",
+        "issuer": "Udemy",
+        "date": "2025-10-09",
+        "url": "https://www.udemy.com/certificate/UC-84899352-25f5-4ebe-a6ad-d723ad0b2858/",
+        "badge": "/badges/udemy.webp",
+        "need_bagde_background": true
+    },
+    {
+        "title": "The AI Engineer Course 2026: Complete AI Engineer Bootcamp",
+        "issuer": "Udemy",
+        "date": "2025-11-25",
+        "url": "https://www.udemy.com/certificate/UC-3d09248d-79ea-4d50-8092-818bf235971f/",
+        "badge": "/badges/udemy.webp",
+        "need_bagde_background": true
+    },
+    {
+        "title": "React JS - Complete Guide for Frontend Web Development",
+        "issuer": "Udemy",
+        "date": "2022-08-26",
+        "url": "https://www.udemy.com/certificate/UC-dbf49a42-5ba8-4abe-a089-d73dc3be07bb/",
+        "badge": "/badges/udemy.webp",
+        "need_bagde_background": true
+    },
+    {
+        "title": "The Web Developer Bootcamp 2026",
+        "issuer": "Udemy",
+        "date": "2024-02-03",
+        "url": "https://www.udemy.com/certificate/UC-ce1a9b4a-1a79-488c-8e9c-20eb7fd3dc94/",
+        "badge": "/badges/udemy.webp",
+        "need_bagde_background": true
+    }
+]

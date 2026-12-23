@@ -1,0 +1,111 @@
+.certifications:hover h2 {
+  color: var(--certifications);
+}
+
+.certifications .block {
+  padding: 20px 15px;
+}
+
+.certifications .block .certifications-scroll-hint {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  width: fit-content;
+  margin: 20px auto 0;
+  font-weight: 600;
+  text-align: center;
+  transition: opacity 180ms ease, transform 180ms ease;
+}
+
+.certifications-scroll-hint.is-hidden {
+  opacity: 0;
+  transform: translateY(4px);
+  pointer-events: none;
+}
+
+.certifications-scroll-hint span {
+  display: inline-block;
+  animation: certification-scroll-bounce 1.8s ease-in-out infinite;
+}
+
+@keyframes certification-scroll-bounce {
+  0%, 100% {
+    transform: translateY(-2px);
+  }
+  50% {
+    transform: translateY(3px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .certifications .block .certifications-scroll-hint {
+    transition: none;
+  }
+
+  .certifications-scroll-hint span {
+    animation: none;
+  }
+}
+
+.certifications-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+  max-height: 480px;
+  overflow-y: auto;
+}
+
+.certifications-list:focus-visible {
+  outline: 2px solid var(--certifications) !important;
+  outline-offset: 4px;
+}
+
+.certifications-list li {
+  display: flex;
+  flex-shrink: 0;
+  align-items: center;
+  gap: 20px;
+}
+
+.certification-badge {
+  width: 80px;
+  height: 80px;
+  flex-shrink: 0;
+  object-fit: contain;
+}
+
+.certification-badge-background {
+  width: 70px;
+  height: 70px;
+  box-sizing: border-box;
+  padding: 18px;
+  border-radius: 50%;
+  margin: 0 5px;
+  background-color: #ffffffd4;
+}
+
+.certification-details {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.certifications h3 {
+  margin-bottom: 10px;
+  color: var(--contentHeading);
+  font-size: 20px;
+}
+
+.certifications .block p {
+  color: var(--contentParagraph-light);
+  font-size: 14px;
+}
+
+.certifications a {
+  color: var(--link);
+}
+
+.certifications a:hover {
+  color: var(--link-hover);
+}

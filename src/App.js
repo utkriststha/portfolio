@@ -3,6 +3,7 @@ import Intro from "./component/intro/intro";
 import Hover from "./component/hover/hover";
 import About from "./component/about/about";
 import Education from "./component/education/education";
+import Certifications from "./component/certifications/certifications";
 // import Skills from "./component/skills/skills";
 import Experience from "./component/experience/experience";
 import Projects from "./component/myProjects/projects";
@@ -69,7 +70,7 @@ function App() {
     // Section Header Color Change on Scroll
     useEffect(() => {
         const sections = document.querySelectorAll(
-        "#about, #experience, #education, #projects"
+        "#about, #experience, #education, #certifications, #projects"
         );
 
         const observer = new IntersectionObserver(
@@ -105,6 +106,7 @@ function App() {
             <About />
             <Experience />
             <Education />
+            <Certifications />
             {/* <Skills /> */}
             <Projects />
             <Footer />
