@@ -5,7 +5,7 @@ certifications, and projects in AI engineering, machine learning, and full-stack
 development. The site includes light and dark themes, animated backgrounds, and
 section navigation.
 
-**GitHub Pages:** https://utkriststha.github.io/portfolio/
+**Website:** https://utkriststha.me/
 
 ## Tech stack
 
@@ -42,7 +42,7 @@ declare peer dependencies on older React versions.
 To build locally with the same asset path used by GitHub Pages:
 
 ```sh
-PUBLIC_URL=https://utkriststha.github.io/portfolio npm run build
+PUBLIC_URL=https://utkriststha.me/ npm run build
 ```
 
 ## Updating content
@@ -66,14 +66,20 @@ in `src/App.css` and `src/index.css`.
 ## Deployment
 
 The [deployment workflow](.github/workflows/deploy.yml) runs whenever a commit is
-pushed to `master`. It installs dependencies, builds the app with the repository's
-GitHub Pages URL, and publishes `build/` to the `gh-pages` branch.
+pushed to `master`. It installs dependencies, builds the app for
+`https://utkriststha.me/`, and publishes `build/` to the `gh-pages` branch.
+The `public/CNAME` file is copied into the build to preserve the custom domain
+on each deployment.
 
 After the first successful workflow run, configure the repository:
 
 1. Open **Settings → Pages**.
 2. Set **Source** to **Deploy from a branch**.
 3. Select **gh-pages** and **/ (root)**, then save.
+4. Set **Custom domain** to `utkriststha.me`.
+5. Configure the domain's DNS for GitHub Pages using GitHub's
+   [custom domain instructions](https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site/managing-a-custom-domain-for-your-github-pages-site).
+6. Enable **Enforce HTTPS** once GitHub has provisioned the certificate.
 
 The workflow uses the built-in `GITHUB_TOKEN`; no additional secret is needed.
 You can monitor builds and deployments in the repository's **Actions** tab.
