@@ -1,70 +1,79 @@
-# Getting Started with Create React App
+# Utkrist Shrestha — Portfolio
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A personal portfolio built with React, showcasing my experience, education,
+certifications, and projects in AI engineering, machine learning, and full-stack
+development. The site includes light and dark themes, animated backgrounds, and
+section navigation.
 
-## Available Scripts
+**GitHub Pages:** https://utkriststha.github.io/portfolio/
 
-In the project directory, you can run:
+## Tech stack
 
-### `npm start`
+- React 18 and Create React App (`react-scripts`)
+- CSS for styling and animations
+- `react-scroll` for section navigation
+- `use-local-storage` for saving the theme preference
+- GitHub Actions and GitHub Pages for deployment
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+## Run locally
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+Use Node.js 22 and npm to match the deployment workflow.
 
-### `npm test`
+```sh
+git clone https://github.com/utkriststha/portfolio.git
+cd portfolio
+npm ci --legacy-peer-deps
+npm start
+```
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+Open http://localhost:3000. The development server reloads when source files change.
 
-### `npm run build`
+The `--legacy-peer-deps` flag is required because some animation dependencies
+declare peer dependencies on older React versions.
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+## Scripts
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+| Command | Purpose |
+| --- | --- |
+| `npm start` | Start the local development server. |
+| `npm run build` | Generate the production site in `build/`. |
+| `npm test` | Start the test runner in watch mode. |
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+To build locally with the same asset path used by GitHub Pages:
 
-### `npm run eject`
+```sh
+PUBLIC_URL=https://utkriststha.github.io/portfolio npm run build
+```
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+## Updating content
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+Most content lives in `src/component/`. Each section has its own component and
+stylesheet.
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+| Content | Location |
+| --- | --- |
+| Introduction and contact links | `src/component/intro/intro.js` |
+| Biography | `src/component/about/about.js` |
+| Work experience | `src/component/experience/experience.json` |
+| Education | `src/component/education/education.js` |
+| Certifications | `src/component/certifications/certifications.json` |
+| Projects | `src/component/myProjects/projects.json` |
+| Static assets and certification badges | `public/` |
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+`src/App.js` assembles the page sections and manages the theme. Shared styles live
+in `src/App.css` and `src/index.css`.
 
-## Learn More
+## Deployment
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+The [deployment workflow](.github/workflows/deploy.yml) runs whenever a commit is
+pushed to `master`. It installs dependencies, builds the app with the repository's
+GitHub Pages URL, and publishes `build/` to the `gh-pages` branch.
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+After the first successful workflow run, configure the repository:
 
-### Code Splitting
+1. Open **Settings → Pages**.
+2. Set **Source** to **Deploy from a branch**.
+3. Select **gh-pages** and **/ (root)**, then save.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+The workflow uses the built-in `GITHUB_TOKEN`; no additional secret is needed.
+You can monitor builds and deployments in the repository's **Actions** tab.
