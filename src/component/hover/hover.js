@@ -208,7 +208,7 @@ function Hover({ switchTheme, theme }) {
                         >
                             <span className="iconDetail">Projects</span>
                             <span>
-                                <i className="fa-solid fa-bars-progress"></i>
+                                <i className="fa-solid fa-folder-open"></i>
                             </span>
                         </li>
                     </Link>

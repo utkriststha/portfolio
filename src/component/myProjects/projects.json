@@ -1,28 +1,19 @@
 {
     "web": [
         {
-            "projectName": "QABlog",
-            "subHeading": "Blog Searching Wedsite",
-            "discription": "A website that lets users search blogs on any topic and display all the content of the blog site",
-            "usedLanguage": "API, React/Redux",
-            "githubUrl": "https://github.com/utkriststha/QABlog",
-            "linkUrl": "https://utkriststha.github.io/QABlog/"
+            "projectName": "Scoreboard",
+            "subHeading": "Score tracker website",
+            "discription": "A website that lets users track scores of different games with editable histories, two scoring modes, winner rankings, and local storage",
+            "usedLanguage": "TypeScript, React",
+            "linkUrl": "https://scoreboard.utkriststha.me/"
         },
         {
             "projectName": "UTool",
-            "subHeading": "Collection of Utility Application",
-            "discription": "A website with multiple collections of helpful tools such as calculators, converts, counters, query generators and many more that the user can use for daily life purposes.",
-            "usedLanguage": "API and ReactJS",
+            "subHeading": "Collection of utility application",
+            "discription": "A website with multiple collections of helpful tools such as calculators, converts, counters and many more that the user can use for daily life purposes.",
+            "usedLanguage": "TypeScript, React",
             "githubUrl": "https://github.com/utkriststha/UTool",
             "linkUrl": "https://utkriststha.github.io/UTool/"
-        },
-        {
-            "projectName": "BookMyHotel",
-            "subHeading": "Hotel Booking Wedsite",
-            "discription": "A website that lets users search for hotels and book any available one with hotel name, time/date, number of guests and location search filter.",
-            "usedLanguage": "HTML, CSS, JS, PHP and MySQL",
-            "githubUrl": "https://github.com/utkriststha/BookMyHotel",
-            "linkUrl": "http://bookmyhotel.epizy.com/"
         }
     ],
     "andriod": [

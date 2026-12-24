@@ -24,13 +24,15 @@ function Projects() {
                                 <i className="fa-solid fa-arrow-up-right-from-square"></i>
                             </a>
                         )}
-                        <a
-                            href={projectObj.githubUrl}
-                            target="_blank"
-                            className="icon-link" rel="noreferrer"
-                        >
-                            <i className="fa-brands fa-github"></i>
-                        </a>
+                        {projectObj.githubUrl && (
+                            <a
+                                href={projectObj.githubUrl}
+                                target="_blank"
+                                className="icon-link" rel="noreferrer"
+                            >
+                                <i className="fa-brands fa-github"></i>
+                            </a>
+                        )}
                     </div>
                 </div>
                 <div className="projectDiscription">

@@ -10,7 +10,7 @@ function Intro() {
           I'm <span>Utkrist Shrestha</span>
         </h1>
         <h3>
-          Software Developer and Knowledgebase Engineer | AI, ML, and Automation
+          Software Engineer | AI, ML, Knowledge Base and Automation
           <span className="cursor"> _ </span>
         </h3>
       </div>
