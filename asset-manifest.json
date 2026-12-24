@@ -1,13 +1,13 @@
 {
   "files": {
-    "main.css": "/static/css/main.6e939c1c.css",
-    "main.js": "/static/js/main.69cf7d17.js",
-    "index.html": "/index.html",
-    "main.6e939c1c.css.map": "/static/css/main.6e939c1c.css.map",
-    "main.69cf7d17.js.map": "/static/js/main.69cf7d17.js.map"
+    "main.css": "https://utkriststha.github.io/portfolio/static/css/main.c361605d.css",
+    "main.js": "https://utkriststha.github.io/portfolio/static/js/main.263b342f.js",
+    "index.html": "https://utkriststha.github.io/portfolio/index.html",
+    "main.c361605d.css.map": "https://utkriststha.github.io/portfolio/static/css/main.c361605d.css.map",
+    "main.263b342f.js.map": "https://utkriststha.github.io/portfolio/static/js/main.263b342f.js.map"
   },
   "entrypoints": [
-    "static/css/main.6e939c1c.css",
-    "static/js/main.69cf7d17.js"
+    "static/css/main.c361605d.css",
+    "static/js/main.263b342f.js"
   ]
 }
