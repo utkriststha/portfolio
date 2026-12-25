@@ -1,13 +1,13 @@
 {
   "files": {
     "main.css": "https://utkriststha.me/static/css/main.c361605d.css",
-    "main.js": "https://utkriststha.me/static/js/main.263b342f.js",
+    "main.js": "https://utkriststha.me/static/js/main.64b306e8.js",
     "index.html": "https://utkriststha.me/index.html",
     "main.c361605d.css.map": "https://utkriststha.me/static/css/main.c361605d.css.map",
-    "main.263b342f.js.map": "https://utkriststha.me/static/js/main.263b342f.js.map"
+    "main.64b306e8.js.map": "https://utkriststha.me/static/js/main.64b306e8.js.map"
   },
   "entrypoints": [
     "static/css/main.c361605d.css",
-    "static/js/main.263b342f.js"
+    "static/js/main.64b306e8.js"
   ]
 }
