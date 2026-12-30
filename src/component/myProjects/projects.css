@@ -20,7 +20,7 @@
 .projects div .tabsMenu button {
   color: var(--tab-header);
   padding: 15px;
-  width: 200px;
+  /* width: 200px; */
   font-size: 17px;
   font-weight: 550;
   border: 0.1px solid rgba(33, 33, 33, 0.598);
@@ -47,9 +47,9 @@
   border-left: 1px solid rgba(33, 33, 33, 0.598);
 }
 .projects .borderFiller .borderTop {
-  border-top: 2px solid rgba(33, 33, 33, 0.598);
+  border-top: 1px solid rgba(33, 33, 33, 0.598);
   align-self: flex-end;
-  width: calc(100% - 599px);
+  width: calc(100% - 728px);
 }
 
 .projects .viewContainer {
@@ -169,11 +169,16 @@
   }
 }
 
-@media (width< 859px) {
+@media (width< 1043px) {
   .projects .viewContainer {
     border: 1px solid black;
     border-radius: 5px;
   }
+
+  .projects .borderFiller {
+    display: none;
+  }
+
   .projects .tabsMenu button span {
     display: none;
   }

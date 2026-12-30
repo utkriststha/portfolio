@@ -5,6 +5,7 @@
             "subHeading": "Score tracker website",
             "discription": "A website that lets users track scores of different games with editable histories, two scoring modes, winner rankings, and local storage",
             "usedLanguage": "TypeScript, React",
+            "githubUrl": null,
             "linkUrl": "https://scoreboard.utkriststha.me/"
         },
         {
@@ -16,12 +17,30 @@
             "linkUrl": "https://utool.utkriststha.me/"
         }
     ],
-    "andriod": [
+    "python": [
+        {
+            "projectName": "QuoteGen",
+            "subHeading": "Quote video generator",
+            "discription": "Generate portrait quote videos and automatically upload to TikTok and YouTube.",
+            "usedLanguage": "Python",
+            "githubUrl": "https://github.com/utkriststha/quotegen",
+            "linkUrl": null
+        },
+        {
+            "projectName": "GuessTheMovie",
+            "subHeading": "Movie guessing video generator",
+            "discription": "Create movie guessing videos using cast portraits and a poster reveal.",
+            "usedLanguage": "Python",
+            "githubUrl": "https://github.com/utkriststha/guessthemovie",
+            "linkUrl": null
+        }
+    ],
+    "android": [
         {
             "projectName": "MyCalls",
             "subHeading": "Call Analysis and Visualization App",
             "discription": "An android application that accesses call history and displays call records, analysis and visualization of the call record.",
-            "usedLanguage": "Java, SQL-lite and Andriod Studio(Andriod XML)",
+            "usedLanguage": "Java, SQL-lite and Android Studio(Android XML)",
             "githubUrl": "https://github.com/utkriststha/MyCalls",
             "linkUrl": null
         }

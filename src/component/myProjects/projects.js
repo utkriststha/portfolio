@@ -56,12 +56,20 @@ function Projects() {
             case 2:
                 return (
                     <>
-                        {ProjectData.andriod.map((projectObj, index) =>
+                        {ProjectData.python.map((projectObj, index) =>
                             displayContent(projectObj, index)
                         )}
                     </>
                 );
             case 3:
+                return (
+                    <>
+                        {ProjectData.android.map((projectObj, index) =>
+                            displayContent(projectObj, index)
+                        )}
+                    </>
+                );
+            case 4:
                 return (
                     <>
                         {ProjectData.java.map((projectObj, index) =>
@@ -87,19 +95,25 @@ function Projects() {
                         className={menuState === 1 ? "active" : ""}
                         onClick={() => toggleMenu(1)}
                     >
-                        Web <span>Application</span>
+                        Web<span> Application</span>
                     </button>
                     <button
                         className={menuState === 2 ? "active" : ""}
                         onClick={() => toggleMenu(2)}
                     >
-                        Android <span>Application</span>
+                        Python<span> & Automation</span>
                     </button>
                     <button
                         className={menuState === 3 ? "active" : ""}
                         onClick={() => toggleMenu(3)}
                     >
-                        Java <span>Application</span>
+                        Android<span> Application</span>
+                    </button>
+                    <button
+                        className={menuState === 4 ? "active" : ""}
+                        onClick={() => toggleMenu(4)}
+                    >
+                        Java<span> Application</span>
                     </button>
                 </div>
                 {window.innerWidth > 859 && (
