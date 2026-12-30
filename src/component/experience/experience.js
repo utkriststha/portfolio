@@ -25,22 +25,29 @@ function Experience() {
     <div id="experience" className="container experience">
       <h2>/ experience</h2>
       <div className="block">
+        <div className="experience-toolbar">
+          <div className="window-dots" aria-hidden="true">
+            <span />
+            <span />
+            <span />
+          </div>
+          <span>Work Experience</span>
+        </div>
         <section className="experience-section">
-          {/* Left Nav */}
-          <div className="experience-nav">
+          <div className="experience-nav" role="group" aria-label="Select company">
             {experienceData.map((role, index) => (
               <button
                 key={role.company}
                 className={`nav-item ${index === activeIndex ? "active" : ""}`}
+                aria-pressed={index === activeIndex}
                 onClick={() => handleChange(index)}
               >
                 {role.company}
-                {role.current && <span className="current-dot" />}
+                {role.current && <span className="current-dot" aria-label="Current role">📍</span>}
               </button>
             ))}
           </div>
 
-          {/* Right Content */}
           <div className={`experience-content ${fade ? "fade-in" : "fade-out"}`}>
             <h3 className="job-title">
               {activeRole.title}
